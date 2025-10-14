@@ -1,0 +1,36 @@
+# Arquivos Python compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pastas de build / distribuição
+build/
+dist/
+*.egg-info/
+*.eggs
+
+# Executáveis
+*.exe
+*.msi
+*.bat
+*.cmd
+
+# Arquivos do PyInstaller
+*.spec
+
+# VS Code settings
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
